@@ -12,5 +12,5 @@ brew install --cask pezzasoft/tap/markaround
 
 This installs the signed and notarized universal `MarkAround.app` (Apple Silicon & Intel, macOS 11+) and puts the `markaround` Agent CLI on your `PATH`.
 
-- Website: https://mlperrott.github.io/mark-around/
+- Website: https://markaround.app/
 - Source: https://github.com/mlperrott/mark-around
