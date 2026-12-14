@@ -1,6 +1,6 @@
 cask "markaround" do
-  version "0.1.4"
-  sha256 "b49b4833e78bc61ef963ec84f2dd50e4e263f1c6047fbcc863f62bfe362fe46f"
+  version "0.1.5"
+  sha256 "6a98547def29fb42d9630fef99de26a4ee837e36c4e0560ac12ff2dd43b29259"
 
   url "https://github.com/mlperrott/mark-around/releases/download/v#{version}/MarkAround-#{version}-macos-universal.dmg"
   name "MarkAround"
